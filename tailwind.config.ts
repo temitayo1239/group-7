@@ -31,6 +31,10 @@ export default {
           DEFAULT: "hsl(var(--destructive))",
           foreground: "hsl(var(--destructive-foreground))",
         },
+        success: {
+          DEFAULT: "hsl(var(--success))",
+          foreground: "hsl(var(--success-foreground))",
+        },
         muted: {
           DEFAULT: "hsl(var(--muted))",
           foreground: "hsl(var(--muted-foreground))",
@@ -46,6 +50,15 @@ export default {
         card: {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
+        },
+        memory: {
+          allocated: "hsl(var(--memory-allocated))",
+          free: "hsl(var(--memory-free))",
+          fragment: "hsl(var(--memory-fragment))",
+          process1: "hsl(var(--memory-process-1))",
+          process2: "hsl(var(--memory-process-2))",
+          process3: "hsl(var(--memory-process-3))",
+          process4: "hsl(var(--memory-process-4))",
         },
         sidebar: {
           DEFAULT: "hsl(var(--sidebar-background))",
